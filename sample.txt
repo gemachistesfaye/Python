@@ -2,3 +2,4 @@ This is a sample text file.This is first line.
 this is second line. 
 this is 3rd lineThis is a new line added to the file. 
 this text has to br appended at the ednf of the file
+hi
